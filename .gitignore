@@ -1,0 +1,6 @@
+/generic/
+/api/bbdd.sql
+/.env
+.DS_Store
+/public/build/
+/api/bbdd.sql
